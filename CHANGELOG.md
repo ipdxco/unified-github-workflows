@@ -5,6 +5,28 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Fixed
+- only consider `X.Y.Z` tags when determining the latest release in the `releaser` workflow, so stray tags such as `v3actors` no longer stop final releases from being marked as latest
+
+## [1.0.45] - 2026-09-16
+### Added
+- allow the `releaser` workflow to release a specific SHA while evaluating release policy against a separate ref
+
+## [1.0.44] - 2026-09-15
+### Fixed
+- reject multiline release version values and avoid unsafe prefix matching in release workflows
+
+## [1.0.43] - 2026-08-29
+### Added
+- fix CGO value in go-test workflow
+
+## [1.0.42] - 2026-05-31
+### Added
+- added optional test:bun invocation to the unified JS workflows
+
+## [1.0.41] - 2026-05-31
+### Added
+- added optional test:deno invocation to the unified JS workflows
 
 ## [1.0.40] - 2026-05-01
 ### Fixed
