@@ -193,7 +193,7 @@ jobs:
       - id: release
         name: Create release
         if: steps.tag.outputs.exists == 'false'
-        uses: galargh/action-gh-release@571276229e7c9e6ea18f99bad24122a4c3ec813f # https://github.com/galargh/action-gh-release/pull/1
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           draft: ${{ inputs.draft }}
           tag_name: ${{ steps.version.outputs.tag }}

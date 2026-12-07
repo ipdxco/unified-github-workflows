@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+
+## [1.0.46] - 2026-12-07
+### Changed
+- replace the `galargh/action-gh-release` fork with upstream `softprops/action-gh-release` v3.0.5 in the release workflows
+
 ### Fixed
 - only consider `X.Y.Z` tags when determining the latest release in the `releaser` workflow, so stray tags such as `v3actors` no longer stop final releases from being marked as latest
 
