@@ -4,12 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       query:
+        type: string
         description: Query that finds issues or pull requests to which the label should be added
         required: true
       label:
+        type: string
         description: Label that should be added to issues or pull requests matching the query
         required: true
       dry-run:
+        type: string
         description: If set to true, the workflow will only print expected actions
         required: false
         default: 'true'

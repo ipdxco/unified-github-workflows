@@ -4,9 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       branch:
+        type: string
         description: "Branch to delete"
         required: false
       dry-run:
+        type: string
         description: "Whether to run in dry run mode"
         required: false
         default: 'false'

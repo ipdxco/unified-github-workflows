@@ -4,12 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       force:
+        type: string
         description: "Force copy even if file exists"
         required: false
       version:
+        type: string
         description: "Version to use for templates"
         required: false
       dry-run:
+        type: string
         description: "Whether to run in dry run mode"
         required: false
         default: 'false'

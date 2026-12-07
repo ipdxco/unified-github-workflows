@@ -4,31 +4,39 @@ on:
   workflow_dispatch:
     inputs:
       targets:
+        type: string
         description: "List of repository names to deploy to"
         required: true
       branch:
+        type: string
         description: "Branch to deploy to"
         required: true
       script:
+        type: string
         description: "Script to run"
         required: true
       defaults:
+        type: string
         description: "Defaults to use for each repository"
         required: false
         default: '{}'
       override:
+        type: string
         description: "Override to use for each repository"
         required: false
         default: '{}'
       dry-run:
+        type: string
         description: "Whether to run in dry run mode"
         required: false
         default: 'false'
       reset:
+        type: string
         description: "Whether to allow resetting the branch"
         required: false
         default: 'true'
       rebase:
+        type: string
         description: "Whether to allow rebasing the branch"
         required: false
         default: 'true'

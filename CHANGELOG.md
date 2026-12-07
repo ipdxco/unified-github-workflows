@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - replace the `galargh/action-gh-release` fork with upstream `softprops/action-gh-release` v3.0.5 in the release workflows
 
 ### Fixed
+- declare manual workflow input types to satisfy GitHub workflow schema validation
 - only consider `X.Y.Z` tags when determining the latest release in the `releaser` workflow, so stray tags such as `v3actors` no longer stop final releases from being marked as latest
 
 ## [1.0.45] - 2026-09-16
