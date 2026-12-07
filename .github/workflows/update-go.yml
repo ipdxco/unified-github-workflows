@@ -4,16 +4,20 @@ on:
   workflow_dispatch:
     inputs:
       targets:
+        type: string
         description: "List of repository names to deploy to"
         required: true
       version:
+        type: string
         description: "Go version to update to"
         required: true
       branch:
+        type: string
         description: "Branch to push to"
         required: false
         default: 'uci/update-go'
       dry-run:
+        type: string
         description: "Whether to run in dry run mode"
         required: false
         default: 'false'

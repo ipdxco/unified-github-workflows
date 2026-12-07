@@ -4,12 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       targets:
+        type: string
         description: "List of repository names to deploy to"
         required: true
       files:
+        type: string
         description: "List of files to delete"
         required: true
       dry-run:
+        type: string
         description: "Whether to run in dry run mode"
         required: false
         default: 'false'
