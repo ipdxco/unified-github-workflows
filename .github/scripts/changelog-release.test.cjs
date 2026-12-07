@@ -1,7 +1,6 @@
 const assert = require('node:assert/strict');
 const release = require('./changelog-release.js');
-const fs = require('node:fs');
-const changelog = fs.readFileSync('CHANGELOG.md', 'utf8');
+const changelog = '## Unreleased\n\n## [1.0.46] - 2026-12-07\n### Fixed\n- preserve release tags\n\n## [1.0.45] - 2026-09-16\n- previous notes\n';
 async function scenario({eventName='pull_request', releases=[], existingAliases=false, content=changelog} = {}) {
   const calls = [], outputs = {};
   const context = {eventName, repo:{owner:'ipdxco',repo:'unified-github-workflows'}, sha:'merge-sha', payload:{pull_request:{head:{repo:{full_name:'ipdxco/unified-github-workflows'},sha:'head-sha'},base:{ref:'main'}}}};
